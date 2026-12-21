@@ -111,6 +111,11 @@ app.get('/corporate-training', (req, res) => {
     res.render('corporate-training');
 });
 
+// Activities Route
+app.get('/activities', (req, res) => {
+    res.render('activities');
+});
+
 // Admin Login Page
 app.get('/admin/login', (req, res) => {
     res.render('admin-login', { error: null });

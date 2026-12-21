@@ -45,6 +45,10 @@
       {
         "source": "/corporate-training",
         "function": "api"
+      },
+      {
+        "source": "/activities",
+        "function": "api"
       }
     ]
   },
